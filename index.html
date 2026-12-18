@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Petits Scholars International — International Nursery &amp; Primary School in Accra</title>
+  <link rel="icon" href="https://deeppink-sheep-779741.hostingersite.com/icon.png" />
+  <link rel="apple-touch-icon" href="https://deeppink-sheep-779741.hostingersite.com/apple-icon.png" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="antialiased selection:bg-[#CD8537]/25 selection:text-[#6A0C15]">
+
+  <!-- MASCOT PRELOADER (ORIGINAL WALK-LOOP BEAR) -->
+  <div id="preloader" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#FBFAF7] transition-opacity duration-500">
+    <div class="w-32 h-32 mb-3 flex items-center justify-center">
+      <img src="https://deeppink-sheep-779741.hostingersite.com/mascot/bear-walk-loop.webp" alt="Petits Bear Walking Mascot" class="w-28 h-28 object-contain bear-walk max-w-full h-auto" />
+    </div>
+    <p class="font-display text-xl md:text-2xl text-[#6A0C15] font-medium tracking-tight mb-3">Petits Scholars International</p>
+    <div class="w-52 h-1.5 bg-[#EDEBE3] rounded-full overflow-hidden">
+      <div id="preloader-bar" class="h-full bg-[#CD8537] rounded-full transition-all duration-300" style="width: 25%"></div>
+    </div>
+    <p class="text-xs uppercase tracking-[0.22em] text-[#855121] mt-2.5">Preparing Children for Life</p>
+  </div>
+
+  <!-- STICKY FROSTED GLASS HEADER -->
+  <header class="glass-header sticky top-0 z-50 w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+      <!-- Original Brand SVG Logo -->
+      <a href="#/" data-route="home" class="nav-link flex items-center gap-3 shrink-0 group focus:outline-none">
+        <img src="https://deeppink-sheep-779741.hostingersite.com/logos/primary-school-logo.svg" alt="Petits Scholars International" class="h-16 sm:h-[4.5rem] w-auto object-contain max-w-full" />
+      </a>
+
+      <!-- Center Desktop Nav -->
+      <nav aria-label="Main Navigation" class="hidden xl:flex items-center gap-0.5 text-[13px] font-medium text-[#6A0C15]">
+        <a href="#/" data-route="home" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors">Home</a>
+
+        <!-- About Dropdown -->
+        <div class="relative nav-item">
+          <a href="#/about" data-route="about" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors inline-flex items-center gap-1">
+            About <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+          </a>
+          <div class="nav-dropdown absolute left-0 top-full pt-2 w-64 z-50">
+            <div class="glass-card rounded-2xl p-2 shadow-xl border border-[#EDEBE3]">
+              <a href="#/about#welcome" data-route="about" data-anchor="welcome" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Welcome Message</a>
+              <a href="#/about#guiding-statements" data-route="about" data-anchor="guiding-statements" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Guiding Statements</a>
+              <a href="#/about#facilities" data-route="about" data-anchor="facilities" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Facilities</a>
+              <a href="#/about#dining" data-route="about" data-anchor="dining" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Dining</a>
+              <a href="#/about#parent-app" data-route="about" data-anchor="parent-app" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Parent Communication App</a>
+              <a href="#/about#advisory-board" data-route="about" data-anchor="advisory-board" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Advisory Board</a>
+              <a href="#/careers" data-route="careers" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Join the Team</a>
+              <a href="#/business-network" data-route="business-network" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Parent Business Network</a>
+              <a href="#/about#workshops" data-route="about" data-anchor="workshops" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Parent Online Workshops</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Learning Dropdown -->
+        <div class="relative nav-item">
+          <a href="#/learning" data-route="learning" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors inline-flex items-center gap-1">
+            Learning <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+          </a>
+          <div class="nav-dropdown absolute left-0 top-full pt-2 w-64 z-50">
+            <div class="glass-card rounded-2xl p-2 shadow-xl border border-[#EDEBE3]">
+              <a href="#/early-years" data-route="early-years" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15] font-semibold">Early Years (6m – 5y)</a>
+              <a href="#/primary" data-route="primary" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15] font-semibold">Primary (Years 1 – 6)</a>
+              <a href="#/learning#enrichment" data-route="learning" data-anchor="enrichment" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Enrichment Programmes</a>
+              <a href="#/learning/send-inclusion" data-route="send-inclusion" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">SEND &amp; Inclusion</a>
+              <a href="#/learning#approach" data-route="learning" data-anchor="approach" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Approaches to Learning</a>
+              <a href="#/learning#secondary" data-route="learning" data-anchor="secondary" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Secondary School Acceptance</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admissions Dropdown -->
+        <div class="relative nav-item">
+          <a href="#/admissions" data-route="admissions" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors inline-flex items-center gap-1">
+            Admissions <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+          </a>
+          <div class="nav-dropdown absolute left-0 top-full pt-2 w-60 z-50">
+            <div class="glass-card rounded-2xl p-2 shadow-xl border border-[#EDEBE3]">
+              <a href="#/admissions#process" data-route="admissions" data-anchor="process" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Process</a>
+              <a href="#/admissions#year-groups" data-route="admissions" data-anchor="year-groups" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Student Class Placement</a>
+              <a href="#/admissions#book" data-route="admissions" data-anchor="book" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Tours</a>
+              <a href="#/admissions#calendar" data-route="admissions" data-anchor="calendar" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Academic Calendar</a>
+              <a href="#/admissions#standard-day" data-route="admissions" data-anchor="standard-day" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Standard Day</a>
+              <a href="#/admissions#policy" data-route="admissions" data-anchor="policy" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Admissions Policy</a>
+              <a href="#/parents" data-route="parents" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Parent Testimonials</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extended Dropdown -->
+        <div class="relative nav-item">
+          <a href="#/extended" data-route="extended" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors inline-flex items-center gap-1">
+            Extended <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+          </a>
+          <div class="nav-dropdown absolute left-0 top-full pt-2 w-64 z-50">
+            <div class="glass-card rounded-2xl p-2 shadow-xl border border-[#EDEBE3]">
+              <a href="#/extended#skills" data-route="extended" data-anchor="skills" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Scholars Skills for Life Curriculum</a>
+              <a href="#/extended#excursions" data-route="extended" data-anchor="excursions" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Excursions</a>
+              <a href="#/extended#project-based-learning" data-route="extended" data-anchor="project-based-learning" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Project Based Learning</a>
+              <a href="#/extended#clubs" data-route="extended" data-anchor="clubs" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">After-school Clubs</a>
+              <a href="#/extended#swimming" data-route="extended" data-anchor="swimming" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Swimming Programme</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Services Dropdown -->
+        <div class="relative nav-item">
+          <a href="#/services" data-route="services" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors inline-flex items-center gap-1">
+            Services <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+          </a>
+          <div class="nav-dropdown absolute left-0 top-full pt-2 w-56 z-50">
+            <div class="glass-card rounded-2xl p-2 shadow-xl border border-[#EDEBE3]">
+              <a href="#/services#counselling" data-route="services" data-anchor="counselling" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Guidance Counselling</a>
+              <a href="#/services#wellness" data-route="services" data-anchor="wellness" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Wellness Centre</a>
+              <a href="#/services#ride-a-bike" data-route="services" data-anchor="ride-a-bike" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Ride a Bike Programme</a>
+              <a href="#/menu" data-route="menu" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">School Meals</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alumni Dropdown -->
+        <div class="relative nav-item">
+          <a href="#/alumni" data-route="alumni" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors inline-flex items-center gap-1">
+            Alumni <i data-lucide="chevron-down" class="w-3.5 h-3.5 opacity-70"></i>
+          </a>
+          <div class="nav-dropdown absolute left-0 top-full pt-2 w-56 z-50">
+            <div class="glass-card rounded-2xl p-2 shadow-xl border border-[#EDEBE3]">
+              <a href="#/alumni#profile" data-route="alumni" data-anchor="profile" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Graduate Profile</a>
+              <a href="#/alumni#alumni" data-route="alumni" data-anchor="alumni" class="nav-link block px-3.5 py-2 rounded-xl text-xs hover:bg-[#F8EDDD] text-[#6A0C15]">Graduate Success Stories</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#/faqs" data-route="faqs" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors">FAQs</a>
+        <a href="#/contact" data-route="contact" class="nav-link px-2.5 py-2 rounded-full hover:bg-[#6A0C15]/5 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right Utility Controls -->
+      <div class="flex items-center gap-2">
+        <button id="open-search-btn" type="button" aria-label="Ask the Bear Search" class="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15] border border-[#EDEBE3] text-xs font-medium transition-colors">
+          <i data-lucide="search" class="w-4 h-4 text-[#9C6126]"></i>
+          <span class="hidden sm:inline">Ask</span>
+          <kbd class="hidden md:inline-block text-[10px] px-1.5 py-0.5 rounded bg-white border border-[#EDEBE3] text-[#5A2A2D]">⌘K</kbd>
+        </button>
+
+        <div class="hidden md:flex items-center gap-1">
+          <a href="https://www.instagram.com/petitsscholars" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-8 h-8 rounded-full flex items-center justify-center text-[#6A0C15] hover:bg-[#6A0C15]/10 transition-colors">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+          <a href="https://www.facebook.com/PetitsScholarsGh/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-8 h-8 rounded-full flex items-center justify-center text-[#6A0C15] hover:bg-[#6A0C15]/10 transition-colors">
+            <i data-lucide="facebook" class="w-4 h-4"></i>
+          </a>
+          <a href="https://www.tiktok.com/@petitsscholars" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-8 h-8 rounded-full flex items-center justify-center text-[#6A0C15] hover:bg-[#6A0C15]/10 transition-colors text-xs font-bold">
+            TT
+          </a>
+        </div>
+
+        <a href="https://wa.me/233201896017?text=Hello%20Petits%20Scholars%20admissions%2C%20I%27d%20like%20to%20ask%20about%20a%20place%20for%20my%20child." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Admissions" title="WhatsApp Admissions" class="w-9 h-9 rounded-full bg-[#6A0C15] hover:bg-[#3D060B] text-[#FDFCFA] flex items-center justify-center shadow-sm transition-colors">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+        </a>
+
+        <a href="https://app.famly.co/#/inquiry?institutionId=f98f8e82-262a-47cd-b53c-1354543bec1a&hmac=0cb772b28951d381a9e65ffee498d1de4511284268b7cb7cc8716a7aafd4d8c9&locale=en_GB" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex xl:hidden btn-gold px-4 py-2 text-xs font-semibold items-center gap-1.5">
+          Book a Tour <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="xl:hidden w-9 h-9 rounded-full bg-[#F5F4EF] border border-[#EDEBE3] flex items-center justify-center text-[#6A0C15]">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer (Structured Academic Directory) -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-[#FBFAF7] border-b border-[#EDEBE3] px-5 pt-5 pb-7 max-h-[84vh] overflow-y-auto shadow-xl">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#9C6126] mb-2.5">The School</p>
+          <div class="space-y-1.5 font-medium">
+            <a href="#/" data-route="home" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Home</a>
+            <a href="#/about" data-route="about" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">About Us</a>
+            <a href="#/safeguarding" data-route="safeguarding" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Safeguarding &amp; Wellbeing</a>
+            <a href="#/stories" data-route="stories" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Real Stories</a>
+            <a href="#/careers" data-route="careers" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Careers</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#9C6126] mb-2.5">Academics</p>
+          <div class="space-y-1.5 font-medium">
+            <a href="#/learning" data-route="learning" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Curriculum Overview</a>
+            <a href="#/early-years" data-route="early-years" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Early Years (6m – 5y)</a>
+            <a href="#/primary" data-route="primary" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Cambridge Primary (Y1 – Y6)</a>
+            <a href="#/learning/send-inclusion" data-route="send-inclusion" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">SEND &amp; Inclusion</a>
+            <a href="#/alumni" data-route="alumni" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Alumni &amp; Secondary Prep</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#9C6126] mb-2.5">Admissions &amp; Families</p>
+          <div class="space-y-1.5 font-medium">
+            <a href="#/admissions" data-route="admissions" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Admissions &amp; Tours</a>
+            <a href="#/parents" data-route="parents" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Parent Voices &amp; Films</a>
+            <a href="#/business-network" data-route="business-network" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Parent Business Network</a>
+            <a href="#/faqs" data-route="faqs" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Parent FAQs (20)</a>
+            <a href="#/contact" data-route="contact" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Contact &amp; Campus Map</a>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#9C6126] mb-2.5">Campus Life</p>
+          <div class="space-y-1.5 font-medium">
+            <a href="#/extended" data-route="extended" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Skills for Life &amp; Clubs</a>
+            <a href="#/services" data-route="services" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">Student Services</a>
+            <a href="#/menu" data-route="menu" class="nav-link block px-3.5 py-2 rounded-xl bg-[#F5F4EF] hover:bg-[#F8EDDD] text-[#6A0C15]">School Meals &amp; Dining</a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-2.5">
+        <a href="https://app.famly.co/#/inquiry?institutionId=f98f8e82-262a-47cd-b53c-1354543bec1a&hmac=0cb772b28951d381a9e65ffee498d1de4511284268b7cb7cc8716a7aafd4d8c9&locale=en_GB" target="_blank" rel="noopener noreferrer" class="btn-gold px-5 py-2.5 text-xs font-semibold inline-flex items-center gap-1.5">
+          Book a Tour <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+        <a href="https://wa.me/233201896017?text=Hello%20Petits%20Scholars%20admissions%2C%20I%27d%20like%20to%20ask%20about%20a%20place%20for%20my%20child." target="_blank" rel="noopener noreferrer" class="btn-burgundy px-5 py-2.5 text-xs font-semibold inline-flex items-center gap-1.5">
+          WhatsApp Admissions
+        </a>
+      </div>
+    </div>
+    <!-- Reading Progress Hairline -->
+    <div class="h-[2.5px] w-full bg-transparent overflow-hidden">
+      <div id="scroll-progress-bar" class="h-full bg-gradient-to-r from-[#9C6126] via-[#CD8537] to-[#DAA565] transition-[width] duration-100" style="width: 0%"></div>
+    </div>
+  </header>
+
+  <!-- DYNAMIC VIEW CONTAINER -->
+  <main id="app-root" class="min-h-screen"></main>
+
+  <!-- GLOBAL FOOTER (#3D060B) -->
+  <footer class="bg-[#3D060B] text-[#FDFCFA] pt-16 pb-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Newsletter Block -->
+      <div class="rounded-3xl bg-[#6A0C15]/60 border border-white/10 p-6 sm:p-10 mb-14 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-[#E5C194] font-semibold mb-1.5">Stay in the Loop</p>
+          <h3 class="font-display text-2xl sm:text-3xl text-[#FDFCFA]">Join our newsletter for admissions updates, events and school news.</h3>
+        </div>
+        <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto lg:min-w-[410px]">
+          <input id="newsletter-email" type="email" name="email" required placeholder="Your email address" class="flex-1 px-5 py-3.5 rounded-full bg-[#3D060B]/80 border border-white/20 text-[#FDFCFA] placeholder-[#D9BDB9] text-sm focus:outline-none focus:border-[#DAA565]" />
+          <button type="submit" class="btn-gold px-7 py-3.5 text-sm font-semibold shrink-0">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- Footer Columns -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="inline-block bg-white/95 px-4 py-2.5 rounded-2xl">
+            <img src="https://deeppink-sheep-779741.hostingersite.com/logos/primary-school-logo.svg" alt="Petits Scholars International" class="h-20 w-auto object-contain max-w-full" />
+          </div>
+          <p class="text-xs uppercase tracking-[0.2em] text-[#E5C194]">Nurturing young minds and developing talents</p>
+          <p class="text-[15.5px] text-[#F7EFEA] leading-relaxed">
+            A premium, progressive international school in Accra, nurturing children from six months through Cambridge Primary. Preparing Children for Life.
+          </p>
+          <div class="flex items-center gap-3 pt-1">
+            <a href="https://www.instagram.com/petitsscholars" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#CD8537] flex items-center justify-center transition-colors">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.facebook.com/PetitsScholarsGh/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#CD8537] flex items-center justify-center transition-colors">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="https://www.tiktok.com/@petitsscholars" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#CD8537] flex items-center justify-center text-xs font-bold transition-colors">
+              TT
+            </a>
+          </div>
+        </div>
+
+        <!-- EXPLORE -->
+        <div class="lg:col-span-2 space-y-2.5 text-sm">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#E5C194] mb-3">Explore</p>
+          <a href="#/about" data-route="about" class="nav-link block text-[#F7EFEA] hover:text-white">About Us</a>
+          <a href="#/early-years" data-route="early-years" class="nav-link block text-[#F7EFEA] hover:text-white">Early Years</a>
+          <a href="#/primary" data-route="primary" class="nav-link block text-[#F7EFEA] hover:text-white">Primary</a>
+          <a href="#/extended" data-route="extended" class="nav-link block text-[#F7EFEA] hover:text-white">Extended Learning</a>
+          <a href="#/safeguarding" data-route="safeguarding" class="nav-link block text-[#F7EFEA] hover:text-white">Safeguarding &amp; Wellbeing</a>
+          <a href="#/stories" data-route="stories" class="nav-link block text-[#F7EFEA] hover:text-white">Real Stories</a>
+        </div>
+
+        <!-- ADMISSIONS -->
+        <div class="lg:col-span-2 space-y-2.5 text-sm">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#E5C194] mb-3">Admissions</p>
+          <a href="#/admissions#process" data-route="admissions" data-anchor="process" class="nav-link block text-[#F7EFEA] hover:text-white">Admissions Process</a>
+          <a href="#/admissions#book" data-route="admissions" data-anchor="book" class="nav-link block text-[#F7EFEA] hover:text-white">Book a Tour</a>
+          <a href="#/admissions#calendar" data-route="admissions" data-anchor="calendar" class="nav-link block text-[#F7EFEA] hover:text-white">Academic Calendar</a>
+          <a href="#/faqs" data-route="faqs" class="nav-link block text-[#F7EFEA] hover:text-white">FAQs</a>
+          <a href="#/contact" data-route="contact" class="nav-link block text-[#F7EFEA] hover:text-white">Contact Us</a>
+        </div>
+
+        <!-- MORE -->
+        <div class="lg:col-span-2 space-y-2.5 text-sm">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#E5C194] mb-3">More</p>
+          <a href="#/learning/send-inclusion" data-route="send-inclusion" class="nav-link block text-[#F7EFEA] hover:text-white">SEND &amp; Inclusion</a>
+          <a href="#/services" data-route="services" class="nav-link block text-[#F7EFEA] hover:text-white">Student Services</a>
+          <a href="#/alumni" data-route="alumni" class="nav-link block text-[#F7EFEA] hover:text-white">Alumni</a>
+          <a href="#/careers" data-route="careers" class="nav-link block text-[#F7EFEA] hover:text-white">Join the Team</a>
+          <a href="#/business-network" data-route="business-network" class="nav-link block text-[#F7EFEA] hover:text-white">Parent Business Network</a>
+          <a href="#/menu" data-route="menu" class="nav-link block text-[#F7EFEA] hover:text-white">School Meals</a>
+        </div>
+
+        <!-- VISIT US -->
+        <div class="lg:col-span-2 space-y-3 text-sm text-[#F7EFEA]">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#E5C194] mb-3">Visit Us</p>
+          <p>Odoi Kwao St, Airport Residential Area, Accra, Ghana</p>
+          <p><a href="tel:+233201896017" class="hover:text-white underline-offset-2">+233 20 189 6017</a></p>
+          <p><a href="mailto:admissions@petits-scholars.com" class="hover:text-white break-all">admissions@petits-scholars.com</a></p>
+          <p class="text-sm text-[#F0CFA0]">Monday–Friday, 8:00am – 4:00pm</p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#EAD8D5]">
+        <p>© 2026 Petits Scholars International. All rights reserved.</p>
+        <a href="mailto:anarkajaab@gmail.com" class="inline-flex items-center gap-1.5 text-[#F0CFA0] hover:text-white hover:underline font-medium transition-colors">
+          <span>Designed &amp; developed by Felix Anark</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ACCESSIBILITY FLOATING DOCK (BOTTOM-LEFT) -->
+  <div class="a11y-dock fixed bottom-5 left-5 z-50">
+    <button id="a11y-toggle-btn" type="button" aria-label="Reading preferences" title="Reading preferences" class="w-12 h-12 rounded-full bg-[#6A0C15] text-[#FDFCFA] shadow-xl border-2 border-[#FDFCFA]/80 flex items-center justify-center hover:bg-[#3D060B] transition-transform hover:scale-105">
+      <i data-lucide="accessibility" class="w-5 h-5"></i>
+    </button>
+
+    <div id="a11y-dialog" role="dialog" aria-label="Reading preferences" class="hidden absolute bottom-16 left-0 w-80 glass-card rounded-3xl p-5 shadow-2xl border border-[#EDEBE3] text-[#6A0C15]">
+      <div class="flex items-start justify-between mb-3">
+        <div>
+          <h3 class="font-display text-lg font-semibold">Reading preferences</h3>
+          <p class="text-[15px] text-[#5A2A2D]">Saved on this device.</p>
+        </div>
+        <button id="a11y-close-btn" type="button" aria-label="Close reading preferences" class="w-7 h-7 rounded-full hover:bg-[#6A0C15]/10 flex items-center justify-center">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="mb-4">
+        <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#855121] mb-2">Text Size</p>
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" data-size="16px" class="a11y-size-btn py-2 rounded-xl border border-[#6A0C15] bg-[#6A0C15] text-white text-sm font-semibold" aria-pressed="true">A</button>
+          <button type="button" data-size="17.5px" class="a11y-size-btn py-2 rounded-xl border border-[#EDEBE3] bg-white text-[#6A0C15] text-base font-semibold" aria-pressed="false">A</button>
+          <button type="button" data-size="19px" class="a11y-size-btn py-2 rounded-xl border border-[#EDEBE3] bg-white text-[#6A0C15] text-lg font-semibold" aria-pressed="false">A</button>
+        </div>
+      </div>
+
+      <div class="space-y-2.5 text-sm mb-4">
+        <label class="flex items-center justify-between cursor-pointer py-1">
+          <span>Higher contrast</span>
+          <input type="checkbox" id="a11y-contrast-toggle" class="accent-[#6A0C15] w-4 h-4" />
+        </label>
+        <label class="flex items-center justify-between cursor-pointer py-1">
+          <span>Reduce motion</span>
+          <input type="checkbox" id="a11y-motion-toggle" class="accent-[#6A0C15] w-4 h-4" />
+        </label>
+        <label class="flex items-center justify-between cursor-pointer py-1">
+          <span>Underline links</span>
+          <input type="checkbox" id="a11y-underline-toggle" class="accent-[#6A0C15] w-4 h-4" />
+        </label>
+      </div>
+
+      <button id="a11y-reset-btn" type="button" class="w-full py-2.5 rounded-full bg-[#F5F4EF] hover:bg-[#EDEBE3] text-xs font-semibold text-[#6A0C15] transition-colors">
+        Reset to defaults
+      </button>
+    </div>
+  </div>
+
+  <!-- ASK THE BEAR MODAL (⌘K) -->
+  <div id="bear-modal" role="dialog" aria-label="Ask the school" class="hidden fixed inset-0 z-[80] bg-[#3D060B]/60 backdrop-blur-sm flex items-start justify-center pt-14 sm:pt-20 px-4">
+    <div class="w-full max-w-2xl bg-[#FBFAF7] rounded-3xl shadow-2xl border border-[#EDEBE3] overflow-hidden">
+      <!-- Top Search Bar -->
+      <div class="p-4 sm:p-5 border-b border-[#EDEBE3] flex items-center gap-3 bg-white">
+        <img src="https://deeppink-sheep-779741.hostingersite.com/mascot/bear-lean.webp" alt="Petits Bear" class="w-10 h-10 rounded-full object-contain bg-[#F8EDDD]/60 p-1 border border-[#EDEBE3] max-w-full h-auto" />
+        <input id="bear-search-input" type="text" role="combobox" placeholder="Ask me anything: tours, fees, term dates…" class="flex-1 bg-transparent text-[#6A0C15] placeholder-[#6E4A47] text-sm sm:text-base focus:outline-none" />
+        <button id="bear-close-btn" type="button" class="px-3 py-1.5 rounded-full bg-[#F5F4EF] hover:bg-[#EDEBE3] text-xs font-semibold text-[#6A0C15]">ESC</button>
+      </div>
+
+      <!-- Quick Chips inside modal -->
+      <div class="px-5 py-3 bg-[#F5F4EF] border-b border-[#EDEBE3] flex flex-wrap gap-1.5">
+        <button type="button" data-bear-chip="Book a tour" class="bear-chip px-3 py-1 rounded-full bg-white hover:bg-[#F8EDDD] border border-[#EDEBE3] text-xs font-medium text-[#6A0C15]">Book a tour</button>
+        <button type="button" data-bear-chip="Fees" class="bear-chip px-3 py-1 rounded-full bg-white hover:bg-[#F8EDDD] border border-[#EDEBE3] text-xs font-medium text-[#6A0C15]">Fees</button>
+        <button type="button" data-bear-chip="Term dates" class="bear-chip px-3 py-1 rounded-full bg-white hover:bg-[#F8EDDD] border border-[#EDEBE3] text-xs font-medium text-[#6A0C15]">Term dates</button>
+        <button type="button" data-bear-chip="Where are you?" class="bear-chip px-3 py-1 rounded-full bg-white hover:bg-[#F8EDDD] border border-[#EDEBE3] text-xs font-medium text-[#6A0C15]">Where are you?</button>
+        <button type="button" data-bear-chip="Clubs" class="bear-chip px-3 py-1 rounded-full bg-white hover:bg-[#F8EDDD] border border-[#EDEBE3] text-xs font-medium text-[#6A0C15]">Clubs</button>
+        <button type="button" data-bear-chip="Careers" class="bear-chip px-3 py-1 rounded-full bg-white hover:bg-[#F8EDDD] border border-[#EDEBE3] text-xs font-medium text-[#6A0C15]">Careers</button>
+      </div>
+
+      <!-- Dynamic Answer & Results -->
+      <div id="bear-results-body" class="p-5 max-h-[55vh] overflow-y-auto space-y-4"></div>
+
+      <!-- Keyboard Legend -->
+      <div class="px-5 py-2 bg-white border-t border-[#EDEBE3] flex items-center gap-4 text-[11px] text-[#5A2A2D]">
+        <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-[#F5F4EF] border border-[#EDEBE3] text-[#6A0C15] font-semibold">↑↓</kbd> browse</span>
+        <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-[#F5F4EF] border border-[#EDEBE3] text-[#6A0C15] font-semibold">↵</kbd> go</span>
+        <span class="inline-flex items-center gap-1"><kbd class="px-1.5 py-0.5 rounded bg-[#F5F4EF] border border-[#EDEBE3] text-[#6A0C15] font-semibold">esc</kbd> close</span>
+      </div>
+      <!-- Modal Footer -->
+      <div class="px-5 py-3.5 bg-[#F5F4EF] border-t border-[#EDEBE3] flex flex-wrap items-center justify-between gap-3 text-xs text-[#5A2A2D]">
+        <span>Not quite it? Send your question to admissions.</span>
+        <a id="bear-whatsapp-fallback" href="https://wa.me/233201896017?text=Hello%20Petits%20Scholars%20admissions%2C%20I%27d%20like%20to%20ask%20a%20question." target="_blank" rel="noopener noreferrer" class="btn-burgundy px-4 py-2 text-xs font-semibold inline-flex items-center gap-1.5">
+          Ask on WhatsApp <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- GENERIC CONTENT / STORY / FILM / PHOTO LIGHTBOX / REQUEST MODAL -->
+  <div id="content-modal" role="dialog" aria-modal="true" class="hidden fixed inset-0 z-[85] bg-[#3D060B]/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-3xl bg-[#FBFAF7] rounded-3xl shadow-2xl border border-[#EDEBE3] overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="px-6 py-4 bg-white border-b border-[#EDEBE3] flex items-center justify-between">
+        <p id="content-modal-kicker" class="text-xs uppercase tracking-[0.2em] text-[#9C6126] font-semibold">Petits Scholars</p>
+        <button id="content-modal-close" type="button" aria-label="Close modal" class="w-8 h-8 rounded-full bg-[#F5F4EF] hover:bg-[#EDEBE3] flex items-center justify-center text-[#6A0C15]">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="content-modal-body" class="p-6 sm:p-8 overflow-y-auto space-y-4"></div>
+    </div>
+  </div>
+
+  <!-- FLOATING BACK TO TOP -->
+  <button id="back-to-top-btn" type="button" aria-label="Back to top" title="Back to top" class="hidden fixed bottom-5 right-5 z-40 w-11 h-11 rounded-full glass-card border border-[#CD8537]/40 text-[#6A0C15] hover:bg-[#6A0C15] hover:text-[#FDFCFA] shadow-lg flex items-center justify-center transition-all">
+    <i data-lucide="arrow-up" class="w-4 h-4"></i>
+  </button>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="hidden fixed bottom-6 right-6 z-[95] bg-[#3D060B] text-[#FDFCFA] px-5 py-3.5 rounded-2xl shadow-2xl border border-[#DAA565]/40 text-sm flex items-center gap-3">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#DAA565]"></span>
+    <span id="toast-msg">Saved!</span>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

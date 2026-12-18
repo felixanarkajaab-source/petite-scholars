@@ -1,0 +1,270 @@
+:root {
+      --color-ink-900: #6A0C15;
+      --color-ink-950: #3D060B;
+      --color-ink-700: #7A2A2E;
+      --color-warm-red: #7D1820;
+      --color-cream-100: #FBFAF7;
+      --color-cream-200: #F5F4EF;
+      --color-cream-300: #EDEBE3;
+      --color-warm-white: #FDFCFA;
+      --color-gold-primary: #CD8537;
+      --color-gold-light: #DAA565;
+      --color-gold-soft: #F8EDDD;
+      --color-gold-700: #9C6126;
+      --color-gold-800: #855121;
+      --color-earth: #5C391A;
+      --color-taupe: #6E4A47;
+      --color-sand-dark: #E5C194;
+      --color-blush-dark: #EAD8D5;
+      --glass-tint: 255 255 255;
+      --glass-alpha: .74;
+      --glass-alpha-strong: .86;
+      --glass-alpha-subtle: .7;
+      --glass-blur: 18px;
+      --glass-saturate: 1.7;
+      --glass-border: rgba(255, 255, 255, 0.65);
+      --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.78);
+      --glass-shadow: 0 24px 60px -28px rgba(61, 6, 11, 0.45);
+      --base-font-size: 16px;
+    }
+
+    html {
+      font-size: var(--base-font-size);
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+      background-color: var(--color-cream-100);
+      color: var(--color-ink-900);
+      overflow-x: hidden;
+      line-height: 1.55;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+      letter-spacing: -0.015em;
+    }
+
+    .glass-header {
+      background: rgba(255, 255, 255, 0.76);
+      backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+      -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+      border-bottom: 1px solid rgba(106, 12, 21, 0.08);
+    }
+
+    /* Anchor scroll clearance for sticky header + sticky subnav */
+    [id] {
+      scroll-margin-top: 9.25rem;
+    }
+
+    /* Hide horizontal scrollbar on clean pill rails while keeping touch/trackpad scroll */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Academic prose & card legibility enforcement */
+    #app-root p {
+      line-height: 1.68;
+    }
+    #app-root table th,
+    #app-root table td {
+      line-height: 1.5;
+    }
+
+    .glass-card {
+      background: rgba(253, 252, 250, 0.94);
+      backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+      -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: var(--glass-highlight), var(--glass-shadow);
+    }
+
+    .btn-gold {
+      background-color: #CD8537;
+      color: #FDFCFA;
+      border-radius: 9999px;
+      transition: all 0.22s ease;
+      box-shadow: 0 10px 24px -10px rgba(205, 133, 55, 0.65);
+    }
+    .btn-gold:hover {
+      background-color: #b7732b;
+      transform: translateY(-1px);
+    }
+
+    .btn-burgundy {
+      background-color: #6A0C15;
+      color: #FDFCFA;
+      border-radius: 9999px;
+      transition: all 0.22s ease;
+    }
+    .btn-burgundy:hover {
+      background-color: #3D060B;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-burgundy {
+      border: 1.5px solid rgba(106, 12, 21, 0.28);
+      color: #6A0C15;
+      background: rgba(253, 252, 250, 0.75);
+      border-radius: 9999px;
+      transition: all 0.2s ease;
+    }
+    .btn-outline-burgundy:hover {
+      border-color: #6A0C15;
+      background: #6A0C15;
+      color: #FDFCFA;
+    }
+
+    /* Dropdown hover & focus */
+    .nav-item:hover .nav-dropdown,
+    .nav-item:focus-within .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .nav-dropdown {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+    }
+
+    /* Marquee */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 30s linear infinite;
+    }
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    /* Museum-grade ambient lighting, editorial hairlines & custom range slider */
+    .burgundy-ambient {
+      background-image:
+        radial-gradient(circle at 14% 18%, rgba(205, 133, 55, 0.16), transparent 46%),
+        radial-gradient(circle at 86% 82%, rgba(125, 24, 32, 0.38), transparent 52%);
+    }
+    .editorial-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(205, 133, 55, 0.42), transparent);
+    }
+    .editorial-dropcap::first-letter {
+      font-family: 'Playfair Display', Georgia, serif;
+      float: left;
+      font-size: 3.1rem;
+      line-height: 0.86;
+      padding-right: 0.55rem;
+      padding-top: 0.12rem;
+      color: #9C6126;
+      font-weight: 600;
+    }
+    input[type="range"].journey-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 9999px;
+      background: #EDEBE3;
+      outline: none;
+    }
+    input[type="range"].journey-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #6A0C15;
+      border: 3px solid #DAA565;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(61, 6, 11, 0.3);
+      transition: transform 0.18s ease;
+    }
+    input[type="range"].journey-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.14);
+    }
+
+    /* Editorial fluid display scale & tactile micro-interactions */
+    .display-hero {
+      font-size: clamp(2.4rem, 4.4vw, 3.35rem);
+      line-height: 1.05;
+      letter-spacing: -0.018em;
+    }
+    .display-section {
+      font-size: clamp(2.15rem, 4.2vw, 3.75rem);
+      line-height: 1.08;
+      letter-spacing: -0.016em;
+    }
+    .card-elevate {
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+    .card-elevate:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 24px 48px -22px rgba(61, 6, 11, 0.22);
+    }
+
+    /* Active nav indicator */
+    header .nav-top-active {
+      background-color: #F8EDDD;
+      color: #6A0C15;
+      font-weight: 600;
+      box-shadow: inset 0 0 0 1px rgba(205, 133, 55, 0.35);
+    }
+
+    /* Scroll reveal choreography */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-up.is-visible,
+    body.a11y-reduce-motion .reveal-up {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 9px; height: 9px; }
+    ::-webkit-scrollbar-track { background: #F5F4EF; }
+    ::-webkit-scrollbar-thumb { background: #D5C7B8; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #9C6126; }
+
+    /* Bear walk subtle bounce */
+    @keyframes bearWalk {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .bear-walk {
+      animation: bearWalk 0.75s ease-in-out infinite;
+    }
+
+    /* Accessibility overrides */
+    body.a11y-contrast {
+      --color-cream-100: #FFFFFF;
+      --color-cream-200: #F4F2EC;
+      --color-ink-900: #3A0308;
+      --color-taupe: #3A0308;
+    }
+    body.a11y-contrast .text-muted-taupe {
+      color: #2D0206 !important;
+    }
+    body.a11y-contrast .glass-card {
+      background: rgba(255, 255, 255, 0.96) !important;
+      border: 2px solid #6A0C15 !important;
+    }
+    body.a11y-underline a,
+    body.a11y-underline button.link-like {
+      text-decoration: underline !important;
+      text-underline-offset: 3px;
+    }
+    body.a11y-reduce-motion *,
+    body.a11y-reduce-motion *::before,
+    body.a11y-reduce-motion *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }

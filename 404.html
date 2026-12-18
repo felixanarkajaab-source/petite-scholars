@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Redirecting — Petits Scholars International</title>
+  <script>
+    (function () {
+      var segs = window.location.pathname.split('/').filter(Boolean);
+      var repoBase = segs.length > 0 ? '/' + segs[0] + '/' : '/';
+      var rest = segs.slice(1).join('/');
+      var target = rest ? repoBase + '#/' + rest + window.location.hash : repoBase;
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body></body>
+</html>
